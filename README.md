@@ -1,73 +1,127 @@
-# Welcome to your Lovable project
+# InvoiceGenie
 
-## Project info
+A modern GST Invoice & Billing Management System built with React, TypeScript, Firebase Firestore, Vite and Tailwind CSS.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Overview
 
-## How can I edit this code?
+InvoiceGenie is a cloud-based invoicing application that helps businesses generate GST-compliant invoices, manage customers and products, maintain invoice history, and generate monthly GST reports for easier tax filing.
 
-There are several ways of editing your application.
+## Features
 
-**Use Lovable**
+- GST Tax Invoice Generation
+- Proforma Invoice Generation
+- Automatic Invoice Number Generation
+- Customer Management
+- Product Management
+- Invoice History
+- Monthly GST Report Generation
+- Dashboard Analytics
+- Company Settings Management
+- Firebase Firestore Cloud Database
+- Responsive Design
+- Dark & Light Theme
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- React Router
+- Firebase Firestore
+- Lucide React
 
-**Use your preferred IDE**
+## System Architecture
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+```text
+                    InvoiceGenie
+                          |
+        +-----------------+-----------------+
+        |                 |                 |
+   Customers         Products          Settings
+        |                 |                 |
+        +-----------------+-----------------+
+                          |
+                  Invoice Generator
+                 /                  \
+        Tax Invoice          Proforma Invoice
+                 \                  /
+                  +--------+--------+
+                           |
+                    Invoice History
+                           |
+                 Monthly GST Reports
+                           |
+                 Firebase Firestore
+```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Project Workflow
 
-Follow these steps:
+1. Add Products
+2. Add Customers
+3. Generate Tax or Proforma Invoice
+4. Save data to Firestore
+5. View Invoice History
+6. Generate Monthly GST Report
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Folder Structure
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+```text
+src/
+├── assets
+├── components
+├── hooks
+├── lib
+├── pages
+├── types
+├── App.tsx
+└── main.tsx
+```
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Database Structure
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```text
+Firestore
+│
+├── customers
+├── products
+├── invoices
+└── settings
+```
+
+## Installation
+
+```bash
+git clone https://github.com/tusharbanga/InvoiceGenie.git
+cd InvoiceGenie
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Firebase Setup
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+1. Create a Firebase Project.
+2. Enable Firestore Database.
+3. Replace the Firebase configuration in `src/lib/firebase.ts`.
+4. Publish Firestore rules.
+5. Run the application.
 
-**Use GitHub Codespaces**
+## Future Enhancements
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- PDF Export
+- Email Invoice Sharing
+- Inventory Management
+- Authentication
+- Multi-business Support
+- Sales Analytics
 
-## What technologies are used for this project?
+## Author
 
-This project is built with:
+**Tushar Banga**
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+GitHub: https://github.com/tusharbanga
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Built with ❤️ using React, TypeScript, Firebase Firestore and Tailwind CSS.
