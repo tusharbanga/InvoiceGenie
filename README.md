@@ -1,6 +1,5 @@
-# InvoiceGenie
-
-A modern GST Invoice & Billing Management System built with React, TypeScript, Firebase Firestore, Vite and Tailwind CSS.
+<h1 align='center'>InvoiceGenie</h2>
+<h3 align='center'>A modern GST Invoice & Billing Management System built with React, TypeScript, Firebase Firestore, Vite and Tailwind CSS.</h3>
 
 ## Overview
 
