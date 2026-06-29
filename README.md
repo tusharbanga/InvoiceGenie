@@ -1,11 +1,10 @@
 <h1 align='center'>InvoiceGenie</h2>
 <h3 align='center'>A modern GST Invoice & Billing Management System built with React, TypeScript, Firebase Firestore, Vite and Tailwind CSS.</h3>
 
-## Overview
-
+<h2>Overview</h2>
 InvoiceGenie is a cloud-based invoicing application that helps businesses generate GST-compliant invoices, manage customers and products, maintain invoice history, and generate monthly GST reports for easier tax filing.
 
-## Features
+<h2>Features</h2>
 
 - GST Tax Invoice Generation
 - Proforma Invoice Generation
@@ -19,8 +18,7 @@ InvoiceGenie is a cloud-based invoicing application that helps businesses genera
 - Firebase Firestore Cloud Database
 - Responsive Design
 - Dark & Light Theme
-
-## Tech Stack
+<h2>Tech Stack</h2>
 
 - React
 - TypeScript
@@ -55,7 +53,7 @@ InvoiceGenie is a cloud-based invoicing application that helps businesses genera
                  Firebase Firestore
 ```
 
-## Project Workflow
+<h2>Project Workflow</h2>
 
 1. Add Products
 2. Add Customers
@@ -89,7 +87,7 @@ Firestore
 └── settings
 ```
 
-## Installation
+<h2>Installation</h2>
 
 ```bash
 git clone https://github.com/tusharbanga/InvoiceGenie.git
@@ -97,8 +95,7 @@ cd InvoiceGenie
 npm install
 npm run dev
 ```
-
-## Firebase Setup
+<h2>Firebase Setup</h2>
 
 1. Create a Firebase Project.
 2. Enable Firestore Database.
@@ -106,21 +103,12 @@ npm run dev
 4. Publish Firestore rules.
 5. Run the application.
 
-## Future Enhancements
+<h2>Future Enhancements</h2>
 
-- PDF Export
 - Email Invoice Sharing
 - Inventory Management
-- Authentication
 - Multi-business Support
 - Sales Analytics
 
-## Author
+<h2>Live Demo</h2>
 
-**Tushar Banga**
-
-GitHub: https://github.com/tusharbanga
-
----
-
-Built with ❤️ using React, TypeScript, Firebase Firestore and Tailwind CSS.
