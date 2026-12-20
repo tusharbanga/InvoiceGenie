@@ -37,7 +37,30 @@ The [invoice editor](src/pages/CreateInvoice.tsx) calculates tax for each line u
 
 ## Architecture
 
+```mermaid
+flowchart TD
+    subgraph Client[React and TypeScript in the browser]
+        Records[Customers, products and settings] --> Service[Invoice service]
+        Records --> Editor[Invoice editor]
+        Editor --> Tax[Line totals and GST split]
+        Tax --> Preview[Invoice preview]
+        Tax --> Service
+        Preview --> PDF[jsPDF and AutoTable]
+        Rough[Rough bill editor] --> RoughPDF[Rough bill PDF generator]
+        Service --> Report[Monthly GST report]
+    end
+    Service <-->|Firebase SDK| DB[(Cloud Firestore)]
+    PDF --> File[Invoice PDF]
+    RoughPDF --> Estimate[Estimate PDF]
+    Report --> CSV[CSV download]
+```
+
+<details>
+<summary>View the original architecture illustration</summary>
+
 ![InvoiceGenie system architecture](assets/image.png)
+
+</details>
 
 The React app reads and writes records directly through the Firebase client SDK. PDF generation and CSV export run in the browser.
 
